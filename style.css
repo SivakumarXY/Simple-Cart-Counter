@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300..800&display=swap');
+
+
+
+*,
+*::before,
+*::after {
+
+    box-sizing: border-box;
+}
+
+body {
+
+    font-family: "Funnel Display", sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    flex-wrap: wrap;
+    height: 100vh;
+
+
+}
+
+
+.myImage {
+
+    height: 250px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+.container {
+
+
+    box-shadow: 0 0 4px red;
+    height: 400px;
+    width: 400px;
+    border-radius: 10px;
+}
+
+button {
+
+    cursor: pointer;
+}
+
+.buynow {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+
+.mybutton {
+
+    width: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    flex-wrap: wrap;
+    margin-left: 100px;
+    margin-top: 10px;
+
+}
+
+
+.createBuynow {
+
+
+    background-color: #ff7a00;
+    color: white;
+    border: 2px solid lightgray;
+    padding: 10px;
+    border-radius: 10px;
+    width: 100px;
+
+
+}
+
+.resetButton {
+
+    display: flex;
+    justify-content: flex-end;
+    width: 100%;
+}
+
+.reset {
+
+    background-color: lightgray;
+    font-weight: 600;
+    border: 2px solid lightgray;
+    padding: 5px;
+    border-radius: 10px;
+    width: 60px;
+    transform: translateY(-2px);
+
+}
